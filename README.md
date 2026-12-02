@@ -10,11 +10,11 @@
 
 ## Why `design-transplant`?
 
-Most screenshot-to-code tools do literal 1:1 cloning: feed them a ride-hailing app, and they generate maps, fare calculators, and driver cards. Conversely, asking an agent to *"apply this style to my existing app"* usually produces generic "vibe-coded" UI—stacked header bars, multi-line pill blobs, random monospace labels, rainbow alert boxes, and broken logic.
+Most screenshot-to-code tools perform literal 1:1 cloning: feed them a ride-hailing app, and they generate maps, fare calculators, and driver cards. Conversely, asking an agent to *"apply this style to my existing app"* usually produces generic "vibe-coded" UI—bloated header stacks, multi-line pill blobs, random developer monospace fonts, rainbow alert boxes, and broken logic.
 
-**`design-transplant` solves both problems.** It treats reference screenshots strictly as **geometry, proportion, color hierarchy, typography, and interaction physics**, strips out 100% of the source domain, and grafts the design system onto your existing codebase through **7 ordered craft passes** and **11 ironclad UI hygiene rules**.
+**`design-transplant` solves both problems.** It treats reference screenshots strictly as **geometry, proportion, color hierarchy, typography, and interaction physics**, strips out 100% of the source domain, grafts the design system onto your existing codebase through **7 ordered craft passes** and **11 ironclad UI hygiene rules**, and concludes with an optional **15-point Jakob's Law UX sweep**.
 
-> **Example:** Feed it screenshots of a sleek crypto/fintech dashboard and transplant that exact atmospheric hero, crisp white card hierarchy, tabular numeric rhythm, and restrained monochrome pill system onto an internal expense-tracking app or a daily habit/learning app—with zero crypto widgets left behind and 100% of your existing state, hooks, and routes intact.
+> **Example:** Feed it screenshots of a sleek crypto/fintech dashboard and transplant that exact atmospheric hero, crisp white card hierarchy, tabular numeric rhythm, and restrained monochrome pill system onto an expense-tracking app or a daily habit/learning app—with zero crypto widgets left behind and 100% of your existing state, hooks, and routes intact.
 
 ---
 
@@ -27,6 +27,7 @@ Most screenshot-to-code tools do literal 1:1 cloning: feed them a ride-hailing a
 - **7 Ordered Craft Passes (No One-Shot Slop):** Applies changes sequentially—Tokens → Layout Skeleton → Spacing & Proximity → Copy Fit & Overflow → Typography & Casing → Surface Hierarchy & Icons → Interactive States.
 - **11 Ironclad UI Hygiene & Anti-Vibe-Code Rules:** Enforces a `<= 35%` mobile header chrome budget, single-line pills (`whitespace-nowrap`), non-collapsible dates/numbers (`tabular-nums`), progressive disclosure over dumped option lists, dedicated modal header bars, and a ban on rogue developer monospace fonts or stacked pastel alert boxes.
 - **5-Lens Severity Audit & Flexible Visual QA:** Runs automated static checks (Accessibility & Touch, Layout Physics & Overflow, Visual DNA Fidelity, Functional Contract, Copy & Micro-Typography) and lets you choose whether to test live in a browser/device immediately or defer visual QA to your APK/IPA build.
+- **Optional Phase 6 — Jakob's Law UX Sweep:** Audits the transplanted UI against 15 battle-tested usability heuristics (navigation tab counts, home/profile placement, discoverable `+` actions, `>= 44px` tap targets, pre-filled inputs, inline validation, empty-state CTAs, loading/saving feedback, and destructive confirmations) with explicit user approval before applying fixes.
 - **Framework-Agnostic:** Auto-detects React/Tailwind, React Native/Expo, Capacitor, Flutter, SwiftUI, Vue, Svelte, or plain CSS/HTML.
 
 ---

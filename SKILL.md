@@ -87,3 +87,12 @@ Read `references/qa-and-verification.md` and run the mandatory audit:
    > *"Static audit, 5-lens checks, and build verification are complete. Would you like to visually test this now (in a local browser, emulator, or connected device), or would you prefer to defer visual testing until you build your APK/IPA/release bundle?"*
    - **If test now:** Help launch the preview/device and walk through the visual parity checklist in `references/qa-and-verification.md`, fixing any visual diffs immediately.
    - **If defer:** Provide a concise, screen-specific visual QA checklist tailored to the modified screens for their later on-device test.
+
+### Phase 6 (Optional): Jakob's Law & Familiar UX Sweep
+
+After Phase 5 is complete, offer the user an optional post-transplant UX sweep:
+> *"Would you also like me to run an optional **Jakob's Law UX Sweep** across the transplanted screens to check navigation conventions, form ergonomics, empty states, and feedback loops?"*
+
+- **If the user declines or skips:** Conclude the workflow cleanly.
+- **If the user accepts:** Read `references/ux-sweep-checklist.md`, audit every modified screen against the 15 rules, and present a prioritized **UX Findings Table** (`Rule #` | `Screen` | `Issue` | `Proposed Fix`).
+- **Approval Gate:** Do NOT modify code during Phase 6 until the user confirms which numbered UX fixes they want applied.
